@@ -10,9 +10,10 @@ This command takes a single parameter, `<Name>`, which represents the name of th
 
 After creating the new position, the position status menu will be displayed automatically. (See below for description.)
 
-__Possible Exceptions:__
+### Possible Exceptions:
 * `PositionAlreadyExists` - When the name provided matches the name of a Position already registered with the bot.
 
+***
 
 
 # `Position Status`
