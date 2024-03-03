@@ -10,8 +10,10 @@ Please Note: In the event an internal `TUser` instance owned by the given member
 
 The menu displayed has an array of buttons allowing for modification of the `TUser`'s attributes.
 
-* `Edit Name`: Edits the name of the `TUser` in question.
-* `Edit Notes`: Edits the internal of the `TUser` in question. This field is only visible by admin users running this specific command.
+### `Edit Name`
+Edits the name of the `TUser` in question.
+### `Edit Notes`
+Edits the internal of the `TUser` in question. This field is only visible by admin users running this specific command.
 * `Edit Availability`: Edits the given `TUser`'s `Availability`.
 * `Add Qualification`: Adds a training `Qualification` for a `TUser`.
 * `Modify Qualification`: Edits the `QualificationLevel` of a job `Qualification` attached to a `TUser`. Qualification levels are hard-coded into the bot, but are easily adjustable. Currently no special handling behavior exists for the "In Progress" level.
