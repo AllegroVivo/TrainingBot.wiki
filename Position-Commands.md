@@ -22,7 +22,7 @@ _(`/positions status`)_
 
 The `Position Status` command should be used when the user wants to either view or change the status of a currently existing job `Position`.
 
-This command takes a single parameter, `<Name>`, corresponding to the name of the `Position` to query. (ie. Courtesan, RP Flex, Security, etc...) Please note: In the event a `Position` with the given name cannot be found, it will be created automatically for you. 
+This command takes a single parameter, `<Name>`, corresponding to the name of the `Position` to query. (ie. Courtesan, RP Flex, Security, etc...) Please Note: In the event a `Position` with the given name cannot be found, it will be created automatically for you. 
 
 The menu displayed has an array of buttons allowing for modification of `Position` elements.
 
