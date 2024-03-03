@@ -14,3 +14,12 @@ When posting the `SignUpMessage`, the bot will cache a reference to the `TextCha
 ***
 # `Availability`
 A `TUser`'s `Availability` is a construct that simply facilitates understanding between the trainer and trainee assigned to a `Training` instance. The trainee should fill out their availability upon making a profile and registering for a `Training`. A qualified `TUser` may query a `TUser`'s `Availability` to coordinate scheduling.
+
+***
+# `Qualification`
+A `TUser` must have one or more attached `Qualification` instances in order to be considered a 'Trainer'. The level of a `Qualification` may be any of the following:
+* Active
+* On Hold
+* Inactive
+* Pending
+Currently, no differentiation between qualification levels is recognized by the bot. This means that regardless of the level, the `TUser` will be considered "qualified" to train.
