@@ -12,7 +12,7 @@ After creating the new position, the position status menu will be displayed auto
 
 ❗Be aware that due to potential data integrity concerns, `Position` objects may ___NOT___ be deleted from the bot, only disabled.
 
-### Possible Exceptions:
+### Possible Exceptions
 * `PositionAlreadyExists` - When the name provided matches the name of a `Position` already registered with the bot.
 
 ***
