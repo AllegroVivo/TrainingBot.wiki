@@ -22,4 +22,5 @@ A `TUser` must have one or more attached `Qualification` instances in order to b
 * On Hold
 * Inactive
 * Pending
+
 Currently, no differentiation between qualification levels is recognized by the bot. This means that regardless of the level, the `TUser` will be considered "qualified" to train.
