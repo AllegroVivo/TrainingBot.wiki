@@ -29,3 +29,9 @@ The menu displayed has an array of buttons allowing for modification of position
 * `Edit Name`: Allows the user to edit the name of the Position in question. This _IS_ case-sensitive.
 * `Add Requirement`: Allows the user to add a Requirement, or 'checklist item' to a Position. All requirements must be 'checked off' by a Trainer to complete a given individual's Training.
 * `Remove Requirement`: Allows the user to permanently remove a Requirement from a position. (Note: This is disabled if there are no Requirements to remove.)
+
+***
+# `Global Requirements`
+_(`/positions global_reqs`)_
+
+The Global Requirements command is intended for use when creating a `Requirement` mandatory for __ALL__ job trainings. This could be useful for something like a Code of Conduct review or some other common training module activity.
