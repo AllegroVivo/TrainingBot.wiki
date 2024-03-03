@@ -23,5 +23,5 @@ A `TUser` must have one or more attached `Qualification` instances in order to b
 * Inactive
 * Pending
 
-## Please Note
+### Please Note
 At present, no differentiation between qualification levels is recognized by the bot. This means that regardless of the level, the `TUser` will be considered "qualified" to train, and thus be able to accept trainees.
