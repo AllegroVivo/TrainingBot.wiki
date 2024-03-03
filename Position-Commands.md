@@ -26,11 +26,11 @@ This command takes a single parameter, `<Name>`, corresponding to the name of th
 
 The menu displayed has an array of buttons allowing for modification of `Position` elements.
 
-### `Edit Name`
+### `Edit Name Button`
 Allows the user to edit the name of the `Position` in question. This _IS_ case-sensitive.
-### `Add Requirement`
+### `Add Requirement Button`
 Allows the user to add a `Requirement`, or 'checklist item' to a `Position`. All requirements must be 'checked off' by a Trainer to complete a given individual's `Training`.
-### `Remove Requirement`
+### `Remove Requirement Button`
 Allows the user to permanently remove a `Requirement` from a `Position`. (Note: This is disabled if there are no requirements to remove.)
 
 ***
