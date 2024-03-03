@@ -10,8 +10,11 @@ Please Note: In the event an internal `TUser` instance owned by the given member
 
 The menu displayed has an array of buttons allowing for modification of the `TUser`'s attributes.
 
-* `Edit Name`: Allows the admin to edit the name of the `TUser` in question.
-* `Edit Notes`: Allows the admin to edit the internal of the `TUser` in question. This field is only visible by admin users running this specific command.
-* `Edit Availability`: Allows the admin to edit the given `TUser`'s availability. 
+* `Edit Name`: Edits the name of the `TUser` in question.
+* `Edit Notes`: Edits the internal of the `TUser` in question. This field is only visible by admin users running this specific command.
+* `Edit Availability`: Edits the given `TUser`'s `Availability`.
+* `Add Qualification`: Adds a training `Qualification` for a `TUser`.
+* `Modify Qualification`: Edits the `QualificationLevel` of a job `Qualification` attached to a `TUser`. Qualification levels are hard-coded into the bot, but are easily adjustable. Currently no special handling behavior exists for the "In Progress" level.
+* `Remove Qualification`: Removes a job `Qualification` from a `TUser`.
 * `Add Requirement`: Allows the admin to add a `Requirement`, or 'checklist item' to a `Position`. All requirements must be 'checked off' by a Trainer to complete a given individual's `Training`.
 * `Remove Requirement`: Allows the user to permanently remove a `Requirement` from a `Position`. (Note: This is disabled if there are no requirements to remove.)
