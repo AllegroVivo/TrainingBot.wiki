@@ -40,9 +40,9 @@ _(`/positions global_reqs`)_
 The Global Requirements command is intended for use when creating a `Requirement` mandatory for __ALL__ job trainings. This could be useful for something like a Code of Conduct review or some other common training module activity.
 
 The menu displayed will be populated with the following buttons:
-### `Add Requirement`
+### `Add Requirement Button`
 Allows the user to add a global `Requirement`, or 'checklist item' to the global requirements list - requirements that must be completed for all types of `Training`.
-### `Remove Requirement`
+### `Remove Requirement Button`
 Allows the user to permanently remove a `Requirement` from the global requirements list. (Note: This is disabled if there are no Requirements to remove.)
 
 ***
