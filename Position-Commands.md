@@ -39,3 +39,5 @@ The Global Requirements command is intended for use when creating a `Requirement
 The menu displayed will be populated with the following buttons:
 * `Add Requirement`: Allows the user to add a global `Requirement`, or 'checklist item' to the global requirements list - requirements that must be completed for all types of `Training`.
 * `Remove Requirement`: Allows the user to permanently remove a `Requirement` from the global requirements list. (Note: This is disabled if there are no Requirements to remove.)
+
+***
