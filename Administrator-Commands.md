@@ -46,3 +46,5 @@ _(`/admin set_log_channel`)_
 This command simply sets the output channel for bot logs to the channel provided. Keep in mind, you cannot unassign the bot log channel, you may only modify it.
 
 This command takes a single parameter, `<Channel>`, which is a mentionable representing the channel where the logs should now be sent.
+
+***
