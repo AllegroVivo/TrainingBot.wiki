@@ -19,9 +19,9 @@ Edits the given `TUser`'s `Availability`.
 ### `Add Qualification`
 Adds a training `Qualification` for a `TUser`.
 ### `Modify Qualification`
-Edits the `QualificationLevel` of a job `Qualification` attached to a `TUser`. Qualification levels are hard-coded into the bot, but are easily adjustable. Currently no special handling behavior exists for the "In Progress" level.
+Edits the `QualificationLevel` of a job `Qualification` attached to a `TUser`. Qualification levels are hard-coded into the bot, but are easily adjustable. Currently no special handling behavior exists for the "In Progress" level. (Note: This is disabled if there are no qualifications to remove.)
 ### `Remove Qualification`
-Removes a job `Qualification` from a `TUser`.
+Removes a job `Qualification` from a `TUser`. (Note: This is disabled if there are no qualifications to remove.)
 ### `Add Requirement`
 Allows the admin to add a `Requirement`, or 'checklist item' to a `Position`. All requirements must be 'checked off' by a Trainer to complete a given individual's `Training`.
 ### `Remove Requirement`
