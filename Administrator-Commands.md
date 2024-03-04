@@ -34,6 +34,6 @@ _(`/admin post_signup`)_
 
 Running this command will post the `Sign-Up Message` in the given channel. This will enable trainers to pick up `Training` instances for which they are qualified. 
 
-This command takes a single parameter, `<Channel>`, which represents the channel where the message should be sent.
+This command takes a single parameter, `<Channel>`, which is a mentionable representing the channel where the message should be sent.
 
-In the event that a `SignUpMessage` is already posted ___anywhere in the server___ that message will be deleted and the newly-posted message will become the only instance.
+In the event that a `SignUpMessage` is already posted ___anywhere in the server___, that message will be deleted and the newly-posted message will become the only instance.
