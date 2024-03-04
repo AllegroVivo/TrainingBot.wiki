@@ -26,3 +26,9 @@ Removes a job `Qualification` from a `TUser`.
 Allows the admin to add a `Requirement`, or 'checklist item' to a `Position`. All requirements must be 'checked off' by a Trainer to complete a given individual's `Training`.
 ### `Remove Requirement`
 Allows the user to permanently remove a `Requirement` from a `Position`. (Note: This is disabled if there are no requirements to remove.)
+
+***
+# `Post Sign-Up`
+
+_(`/admin post_signup`)_
+
