@@ -37,3 +37,12 @@ Running this command will post the `Sign-Up Message` in the given channel. This 
 This command takes a single parameter, `<Channel>`, which is a mentionable representing the channel where the message should be sent.
 
 In the event that a `SignUpMessage` is already posted ___anywhere in the server___, that message will be deleted and the newly-posted message will become the only instance.
+
+***
+# `Set Log Channel`
+
+_(`/admin set_log_channel`)_
+
+This command simply sets the output channel for bot logs to the channel provided. Keep in mind, you cannot unassign the bot log channel, you may only modify it.
+
+This command takes a single parameter, `<Channel>`, which is a mentionable representing the channel where the logs should now be sent.
