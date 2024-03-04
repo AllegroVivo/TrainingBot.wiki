@@ -34,4 +34,4 @@ _(`/admin post_signup`)_
 
 Running this command will post the `Sign-Up Message` in the given channel. This will enable trainers to pick up `Training` instances for which they are qualified. 
 
-This command takes a single parameter, <Channel>, which represents the channel where the message should be sent.
+This command takes a single parameter, `<Channel>`, which represents the channel where the message should be sent.
