@@ -9,6 +9,8 @@ A `Paginator` is the fancy name for a set of buttons attached to a message that 
 
 ![image](https://github.com/AllegroVivo/TrainingBot/assets/79615185/bd68d1db-148d-4f17-bb72-28e1715e2108)
 
+Note that, in this image, we're viewing the trainer dashboard, where a trainer may have more than one `TUser` training underneath them. So, instead of somehow lumping all the trainee and `Requirement` data onto a single embed, making it cluttered and messy, we have a `Paginator` that allows the trainer to flip between much simpler pages of information about the `Training` instances under them.
+
 ***
 # `Qualification`
 A `TUser` must have one or more attached `Qualification` instances in order to be considered a 'Trainer'. The level of a `Qualification` may be any of the following:
