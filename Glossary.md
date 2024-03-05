@@ -1,7 +1,7 @@
 The following page outlines some important terms involved in bot operation.
 
 # `Availability`
-A `TUser`'s `Availability` is a construct that simply facilitates understanding between the trainer and trainee assigned to a `Training` instance. The trainee should fill out their availability upon making a profile and registering for a `Training`. A qualified `TUser` may query a `TUser`'s `Availability` to coordinate scheduling.
+A `TUser`'s `Availability` is a construct that simply facilitates understanding between the trainer and trainee assigned to a `Training` instance. The trainee should fill out their availability upon making a profile and registering for a `Training`. A qualified `TUser` may query a trainee's `Availability` to coordinate scheduling.
 
 
 ***
