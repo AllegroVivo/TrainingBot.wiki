@@ -3,6 +3,11 @@ The following page outlines some important terms involved in bot operation.
 # `Availability`
 A `TUser`'s `Availability` is a construct that simply facilitates understanding between the trainer and trainee assigned to a `Training` instance. The trainee should fill out their availability upon making a profile and registering for a `Training`. A qualified `TUser` may query a trainee's `Availability` to coordinate scheduling.
 
+***
+# `Paginator`
+A `Paginator` is the fancy name for a set of buttons attached to a message that allow you to loop through multiple embeds one at a time, dynamically loading each one individually and typically providing additional functionality for the given page.
+
+![image](https://github.com/AllegroVivo/TrainingBot/assets/79615185/bd68d1db-148d-4f17-bb72-28e1715e2108)
 
 ***
 # `Qualification`
