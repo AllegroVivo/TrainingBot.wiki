@@ -24,7 +24,7 @@ Edits the `QualificationLevel` of a job `Qualification` attached to a `TUser`. Q
 Removes a job `Qualification` from a `TUser`. (Note: This is disabled if there are no qualifications to remove.)
 ### `Add Training`
 Allows the admin to manually add a `Training` instance to a `TUser`.
-### `Remove Requirement`
+### `Remove Training`
 Allows the admin to permanently remove a `Training` instance to a `TUser`. (Note: This is disabled if there are no trainings to remove.)
 
 ***
